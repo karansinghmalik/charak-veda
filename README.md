@@ -13,7 +13,7 @@ At the top of `script.js`, in `SHOP`:
 
 - `mrp`: full price in rupees, e.g. `499`. The 40% offer and totals are worked out from it.
 - `off`: discount percentage used for the price. The "40% off" wording in `index.html` is separate.
-- `shipping`: delivery charge used in the bag. The "Rs 29" wording in `index.html` is separate.
+- `shipping`: delivery charge used in the bag. The "Rs 49" wording in `index.html` is separate.
 - `whatsapp`: number that receives orders
 - `maker`, `licence`: from the bottle. "Who makes it" appears once filled.
 
